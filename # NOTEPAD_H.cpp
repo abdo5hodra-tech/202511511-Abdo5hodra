@@ -1,0 +1,14 @@
+#ifndef NOTEPAD_H
+#define NOTEPAD_H
+
+#include <iostream>
+#include <fstream>
+#include <string>
+using namespace std;
+
+// Function prototypes - declared here, defined in notepad.cpp
+void writeFile(string filename);
+void readFile(string filename);
+void appendFile(string filename);
+
+#endif
